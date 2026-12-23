@@ -115,7 +115,9 @@ function renderOfficialGallery() {
   const grid = document.getElementById('officialGallery');
   const photos = state.eraFilter === 'all'
     ? OFFICIAL_PHOTOS
-    : OFFICIAL_PHOTOS.filter((p) => p.era === state.eraFilter);
+    : state.eraFilter === 'editorial'
+      ? OFFICIAL_PHOTOS.filter((p) => p.luxury)
+      : OFFICIAL_PHOTOS.filter((p) => p.era === state.eraFilter);
 
   grid.innerHTML = photos.map((p) => `
     <figure class="gallery-card" data-photo-id="${p.id}" tabindex="0" role="button" aria-label="${escapeHtml(loc(p.title))}">

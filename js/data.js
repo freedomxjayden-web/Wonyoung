@@ -3,52 +3,135 @@
 
 export const OFFICIAL_PHOTOS = [
   {
-    id: 'bulgari-dec-2025',
-    src: 'assets/images/bulgari_dec_2025.jpg',
+    id: 'bulgari-dec-2025-v2',
+    src: 'assets/images/bulgari_dec_2025_v2.jpg',
     era: '2025',
+    luxury: true,
     date: '2025.12.04',
     credit: 'Wikimedia Commons · BVLGARI Holiday Event Seoul',
     title: {
-      'zh-CN': 'BVLGARI 首尔假日活动官方镜头',
-      'zh-TW': 'BVLGARI 首爾假日活動官方鏡頭',
-      'en': 'BVLGARI Holiday Event in Seoul',
-      'ko': '불가리(BVLGARI) 서울 홀리데이 행사'
+      'zh-CN': 'BVLGARI 首尔假日活动 · Divas\' Dream 造型',
+      'zh-TW': 'BVLGARI 首爾假日活動 · Divas\' Dream 造型',
+      'en': 'BVLGARI Seoul Holiday · Divas\' Dream Look',
+      'ko': '불가리(BVLGARI) 서울 홀리데이 · 디바스 드림'
     },
     caption: {
-      'zh-CN': '2025年12月4日首尔 BVLGARI 品牌活动，暖金光晕下佩戴高定腕表与珠宝，优雅明艳的杂志封面级定格。',
-      'zh-TW': '2025年12月4日首爾 BVLGARI 品牌活動，暖金光暈下佩戴高訂腕錶與珠寶，優雅明豔的雜誌封面級定格。',
-      'en': 'December 4, 2025 — Radiant in warm bokeh lights at BVLGARI Seoul, wearing signature jewelry and timepiece.',
-      'ko': '2025년 12월 4일 서울 불가리 행사, 따스한 조명 아래 우아한 주얼리 스타일링을 선보인 레전드 컷.'
+      'zh-CN': '2025年12月4日首尔 BVLGARI 品牌活动，佩戴 Divas\' Dream 扇形钻饰与红金腕表，明艳典雅的封面级定格。',
+      'zh-TW': '2025年12月4日首爾 BVLGARI 品牌活動，佩戴 Divas\' Dream 扇形鑽飾與紅金腕錶，明豔典雅的封面級定格。',
+      'en': 'December 4, 2025 — Wearing BVLGARI Divas\' Dream jewelry and crimson timepiece in Seoul.',
+      'ko': '2025년 12월 4일 서울 불가리 행사, 디바스 드림 네크리스와 레드 워치로 빛난 완벽한 비주얼.'
+    }
+  },
+  {
+    id: 'bulgari-dec-2025',
+    src: 'assets/images/bulgari_dec_2025.jpg',
+    era: '2025',
+    luxury: true,
+    date: '2025.12.04',
+    credit: 'Wikimedia Commons · BVLGARI Holiday Event Seoul',
+    title: {
+      'zh-CN': 'BVLGARI 首尔假日活动 · 暖金光晕特写',
+      'zh-TW': 'BVLGARI 首爾假日活動 · 暖金光暈特寫',
+      'en': 'BVLGARI Seoul · Warm Bokeh Portrait',
+      'ko': '불가리(BVLGARI) 서울 · 웜 보케 클로즈업'
+    },
+    caption: {
+      'zh-CN': '2025年12月4日暖金色光晕下的温柔浅笑，长卷发与黑色礼服尽显高贵优雅气质。',
+      'zh-TW': '2025年12月4日暖金色光暈下的溫柔淺笑，長捲髮與黑色禮服盡顯高貴優雅氣質。',
+      'en': 'December 4, 2025 — Soft golden bokeh illuminating her poised smile and sculpted waves.',
+      'ko': '2025년 12월 4일 따스한 조명 아래 우아한 미소와 웨이브 헤어가 돋보이는 레전드 컷.'
+    }
+  },
+  {
+    id: 'airport-oct-2025',
+    src: 'assets/images/airport_oct_2025.jpg',
+    era: '2025',
+    luxury: true,
+    date: '2025.10.04',
+    credit: 'Wikimedia Commons · Incheon International Airport',
+    title: {
+      'zh-CN': '仁川机场出发 · Miu Miu 条纹丹宁私服',
+      'zh-TW': '仁川機場出發 · Miu Miu 條紋丹寧私服',
+      'en': 'Incheon Airport · Miu Miu Striped Denim',
+      'ko': '인천국제공항 출국 · 미우미우 스트라이프 데님'
+    },
+    caption: {
+      'zh-CN': '2025年10月4日仁川国际机场，海军蓝条纹抹胸搭复古牛仔裤与 Miu Miu 黑色手袋，松弛明媚的法式少女感。',
+      'zh-TW': '2025年10月4日仁川國際機場，海軍藍條紋平口搭復古牛仔褲與 Miu Miu 黑色手袋，鬆弛明媚的法式少女感。',
+      'en': 'October 4, 2025 — Effortless Parisian-chic airport styling in navy Miu Miu stripes and denim.',
+      'ko': '2025년 10월 4일 인천국제공항, 미우미우 스트라이프 탑과 데님으로 완성한 청량한 공항 패션.'
     }
   },
   {
     id: 'miumiu-2025',
     src: 'assets/images/miumiu_2025.jpg',
     era: '2025',
+    luxury: true,
     date: '2025.06.20',
     credit: 'Wikimedia Commons · Miu Miu Official Photocall',
     title: {
-      'zh-CN': 'Miu Miu 品牌官方拍照活动',
-      'zh-TW': 'Miu Miu 品牌官方拍照活動',
-      'en': 'Miu Miu Official Photocall',
-      'ko': '미우미우(Miu Miu) 공식 포토콜'
+      'zh-CN': 'Miu Miu 品牌官方拍照活动 · 钩针套装',
+      'zh-TW': 'Miu Miu 品牌官方拍照活動 · 鉤針套裝',
+      'en': 'Miu Miu Official Photocall · Crochet Set',
+      'ko': '미우미우(Miu Miu) 공식 포토콜 · 크로셰 셋업'
     },
     caption: {
-      'zh-CN': '2025年6月20日 Miu Miu 活动现场，黑白钩针套装配侧编发与甜美挥手，诠释「人间 Miu Miu」的少女浪漫。',
-      'zh-TW': '2025年6月20日 Miu Miu 活動現場，黑白鉤針套裝配側編髮與甜美揮手，詮釋「人間 Miu Miu」的少女浪漫。',
-      'en': 'June 20, 2025 — Effortless Miu Miu muse energy in a monochrome crochet set and side braid.',
+      'zh-CN': '2025年6月20日 Miu Miu 活动现场，黑白钩针套装配侧编发与甜美挥手，诠释「人间 Miu Miu」的浪漫灵气。',
+      'zh-TW': '2025年6月20日 Miu Miu 活動現場，黑白鉤針套裝配側編髮與甜美揮手，詮釋「人間 Miu Miu」的浪漫靈氣。',
+      'en': 'June 20, 2025 — Signature Miu Miu muse energy in a monochrome crochet set and side braid.',
       'ko': '2025년 6월 20일 미우미우 포토콜, 크로셰 셋업과 땋은 머리로 완성한 인간 미우미우의 정석.'
+    }
+  },
+  {
+    id: 'miumiu-closeup-2025',
+    src: 'assets/images/miumiu_closeup_2025.jpg',
+    era: '2025',
+    luxury: true,
+    date: '2025.06.20',
+    credit: 'Wikimedia Commons · Miu Miu Official Photocall',
+    title: {
+      'zh-CN': 'Miu Miu 活动近景 · 甜美挥手定格',
+      'zh-TW': 'Miu Miu 活動近景 · 甜美揮手定格',
+      'en': 'Miu Miu Photocall · Close-Up Greeting',
+      'ko': '미우미우 포토콜 · 다정한 손인사 클로즈업'
+    },
+    caption: {
+      'zh-CN': '2025年6月20日 Miu Miu 活动高清近景，花朵颈链与法式刘海衬托精致五官。',
+      'zh-TW': '2025年6月20日 Miu Miu 活動高清近景，花朵頸鍊與法式瀏海襯托精緻五官。',
+      'en': 'June 20, 2025 — Close-up greeting highlighting floral choker detailing and wispy bangs.',
+      'ko': '2025년 6월 20일 플라워 초커와 사랑스러운 미소가 돋보이는 고화질 클로즈업.'
+    }
+  },
+  {
+    id: 'april-2025',
+    src: 'assets/images/april_2025.jpg',
+    era: '2025',
+    luxury: false,
+    date: '2025.04.16',
+    credit: 'Wikimedia Commons · Official Spring Appearance',
+    title: {
+      'zh-CN': '2025 春日官方活动 · 瓷肌仙子近景',
+      'zh-TW': '2025 春日官方活動 · 瓷肌仙子近景',
+      'en': 'Spring 2025 Official Portrait · Natural Glow',
+      'ko': '2025 봄 공식 행사 · 청초한 클로즈업'
+    },
+    caption: {
+      'zh-CN': '2025年4月16日官方活动生图特写，自然光影与绿意背景中清透灵动的瓷肌质感。',
+      'zh-TW': '2025年4月16日官方活動生圖特寫，自然光影與綠意背景中清透靈動的瓷肌質感。',
+      'en': 'April 16, 2025 — Porcelain radiance framed by soft daylight and spring greenery.',
+      'ko': '2025년 4월 16일 자연광 아래 투명하고 맑은 비주얼을 담아낸 공식 행사 컷.'
     }
   },
   {
     id: 'bvlgari-mar-2025',
     src: 'assets/images/hero_bvlgari_2025.jpg',
     era: '2025',
+    luxury: true,
     date: '2025.03.27',
     credit: 'Wikimedia Commons · BVLGARI Official Appearance',
     title: {
-      'zh-CN': 'BVLGARI 春季珠宝展官方造型',
-      'zh-TW': 'BVLGARI 春季珠寶展官方造型',
+      'zh-CN': 'BVLGARI 春季珠宝展 · Serpenti 造型',
+      'zh-TW': 'BVLGARI 春季珠寶展 · Serpenti 造型',
       'en': 'BVLGARI Serpenti Exhibition Appearance',
       'ko': '불가리(BVLGARI) 세르펜티 전시 행사'
     },
@@ -63,6 +146,7 @@ export const OFFICIAL_PHOTOS = [
     id: 'mma-2024',
     src: 'assets/images/mma_2024.jpg',
     era: '2024',
+    luxury: false,
     date: '2024.11.30',
     credit: 'Wikimedia Commons · 2024 Melon Music Awards',
     title: {
@@ -79,9 +163,30 @@ export const OFFICIAL_PHOTOS = [
     }
   },
   {
+    id: 'eider-2024',
+    src: 'assets/images/eider_2024.jpg',
+    era: '2024',
+    luxury: false,
+    date: '2024.11.24',
+    credit: 'Wikimedia Commons · Eider Official Photocall',
+    title: {
+      'zh-CN': 'Eider 冬季活动 · 心动 Wink 挥手',
+      'zh-TW': 'Eider 冬季活動 · 心動 Wink 揮手',
+      'en': 'Eider Winter Photocall · Signature Wink',
+      'ko': '아이더(Eider) 포토콜 · 심쿵 윙크 손인사'
+    },
+    caption: {
+      'zh-CN': '2024年11月24日 Eider 品牌拍照活动，奶油白羽绒外套配标志性甜美 Wink，瞬间融化冬日寒意。',
+      'zh-TW': '2024年11月24日 Eider 品牌拍照活動，奶油白羽絨外套配標誌性甜美 Wink，瞬間融化冬日寒意。',
+      'en': 'November 24, 2024 — Warm cream winter styling paired with her unmistakable playful wink.',
+      'ko': '2024년 11월 24일 아이더 포토콜, 포근한 크림 패딩과 사랑스러운 윙크 인사.'
+    }
+  },
+  {
     id: 'airport-2024',
     src: 'assets/images/airport_2024.jpg',
     era: '2024',
+    luxury: false,
     date: '2024.09.07',
     credit: 'Wikimedia Commons · Incheon International Airport T2',
     title: {
@@ -100,7 +205,8 @@ export const OFFICIAL_PHOTOS = [
   {
     id: 'mma-2023',
     src: 'assets/images/mama_2023.jpg',
-    era: '2024',
+    era: 'early',
+    luxury: false,
     date: '2023.12.02',
     credit: 'Wikimedia Commons · 2023 Melon Music Awards',
     title: {
@@ -119,7 +225,8 @@ export const OFFICIAL_PHOTOS = [
   {
     id: 'rimowa-2023',
     src: 'assets/images/rimowa_2023.jpg',
-    era: 'editorial',
+    era: 'early',
+    luxury: true,
     date: '2023.05.13',
     credit: 'Wikimedia Commons · RIMOWA Photo Call',
     title: {
@@ -133,44 +240,6 @@ export const OFFICIAL_PHOTOS = [
       'zh-TW': '2023年5月13日 RIMOWA 品牌活動，俐落格紋灰西裝搭配柔順大波浪長髮，清冷高級的現代摩登氣質。',
       'en': 'May 13, 2023 — Crisp tailored grey blazer and cascading waves at the RIMOWA photocall.',
       'ko': '2023년 5월 13일 리모와 포토콜, 세련된 그레이 재킷과 자연스러운 웨이브 헤어.'
-    }
-  },
-  {
-    id: 'marie-claire-2022',
-    src: 'assets/images/marie_claire_2022.jpg',
-    era: 'editorial',
-    date: '2022.09.02',
-    credit: 'Wikimedia Commons · Marie Claire Korea × FRED',
-    title: {
-      'zh-CN': 'Marie Claire Korea × FRED 珠宝画报',
-      'zh-TW': 'Marie Claire Korea × FRED 珠寶畫報',
-      'en': 'Marie Claire Korea × FRED Jewelry Editorial',
-      'ko': '마리끌레르 코리아 × 프레드(FRED) 주얼리 화보'
-    },
-    caption: {
-      'zh-CN': '2022年9月刊 Marie Claire Korea 携手法国珠宝品牌 FRED 拍摄，展现极具故事感的时尚大片表现力。',
-      'zh-TW': '2022年9月刊 Marie Claire Korea 攜手法國珠寶品牌 FRED 拍攝，展現極具故事感的時尚大片表現力。',
-      'en': 'September 2, 2022 — High-fashion editorial poise for Marie Claire Korea featuring FRED Paris jewelry.',
-      'ko': '2022년 9월 마리끌레르 코리아와 프랑스 주얼리 프레드(FRED)가 함께한 감각적인 화보.'
-    }
-  },
-  {
-    id: 'marie-claire-2020',
-    src: 'assets/images/marie_claire_2020.jpg',
-    era: 'early',
-    date: '2020.05.29',
-    credit: 'Wikimedia Commons · Marie Claire Korea (IZ*ONE Era)',
-    title: {
-      'zh-CN': 'IZ*ONE 时期 · Marie Claire Korea 复古胶片画报',
-      'zh-TW': 'IZ*ONE 時期 · Marie Claire Korea 復古膠片畫報',
-      'en': 'IZ*ONE Era · Marie Claire Korea Vintage Editorial',
-      'ko': 'IZ*ONE 시절 · 마리끌레르 코리아 2020 화보'
-    },
-    caption: {
-      'zh-CN': '2020年5月29日 IZ*ONE 活动期间的 Marie Claire Korea 个人画报，15岁便已惊艳镜头的静谧电影质感。',
-      'zh-TW': '2020年5月29日 IZ*ONE 活動期間的 Marie Claire Korea 個人畫報，15歲便已驚豔鏡頭的靜謐電影質感。',
-      'en': 'May 29, 2020 — Poetic, film-still editorial mood during her IZ*ONE era at just fifteen years old.',
-      'ko': '2020년 5월 29일 아이즈원 시절 마리끌레르 화보, 10대 시절의 신비롭고 깊은 눈빛.'
     }
   }
 ];

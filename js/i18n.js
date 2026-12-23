@@ -46,11 +46,11 @@ export const UI_STRINGS = {
         galleryHint: '点击任意照片可查看大图与拍摄背景',
         pd48Title: '🐰 青涩小兔 · PRODUCE 48 入坑必看',
         conceptTitle: '🐰 概念照 · 时代视觉档案',
-        eraAll: '全部时期',
-        era2025: '2025 近期活动',
-        era2024: '2023—2024 红毯与机场',
-        eraEditorial: '时尚画报与品牌',
-        eraEarly: 'IZ*ONE & 早期'
+        eraAll: '全部精选 (12)',
+        era2025: '2025 最新活动',
+        era2024: '2024 红毯与代言',
+        eraEditorial: '高奢品牌活动',
+        eraEarly: '2023 经典名场面'
       },
       precious: {
         index: 'CHAPTER 03',
@@ -150,11 +150,11 @@ export const UI_STRINGS = {
         galleryHint: '點擊任意照片可檢視大圖與拍攝背景',
         pd48Title: '🐰 青澀小兔 · PRODUCE 48 入坑必看',
         conceptTitle: '🐰 概念照 · 時代視覺檔案',
-        eraAll: '全部時期',
-        era2025: '2025 近期活動',
-        era2024: '2023—2024 紅毯與機場',
-        eraEditorial: '時尚畫報與品牌',
-        eraEarly: 'IZ*ONE & 早期'
+        eraAll: '全部精選 (12)',
+        era2025: '2025 最新活動',
+        era2024: '2024 紅毯與代言',
+        eraEditorial: '高奢品牌活動',
+        eraEarly: '2023 經典名場面'
       },
       precious: {
         index: 'CHAPTER 03',
@@ -254,11 +254,11 @@ export const UI_STRINGS = {
         galleryHint: 'Select any photograph to inspect full resolution and context',
         pd48Title: '🐰 Rookie Bunny · Produce 48 Essentials',
         conceptTitle: '🐰 Concept Photos · Era Archives',
-        eraAll: 'All Eras',
-        era2025: '2025 Appearances',
-        era2024: '2023–2024 Red Carpet',
-        eraEditorial: 'Editorial & Luxury',
-        eraEarly: 'IZ*ONE & Early'
+        eraAll: 'All Curated (12)',
+        era2025: '2025 Latest',
+        era2024: '2024 Red Carpet',
+        eraEditorial: 'Luxury Houses',
+        eraEarly: '2023 Classics'
       },
       precious: {
         index: 'CHAPTER 03',
@@ -358,11 +358,11 @@ export const UI_STRINGS = {
         galleryHint: '사진을 클릭하면 고화질 원본과 촬영 정보를 확인할 수 있습니다',
         pd48Title: '🐰 풋풋한 아기 토끼 · 프로듀스 48 입덕 필수',
         conceptTitle: '🐰 콘셉트 포토 · 활동기 비주얼 아카이브',
-        eraAll: '전체',
-        era2025: '2025 최근 활동',
-        era2024: '2023~2024 시상식·공항',
-        eraEditorial: '화보·브랜드',
-        eraEarly: 'IZ*ONE & 초기'
+        eraAll: '전체 베스트 (12)',
+        era2025: '2025 최신 활동',
+        era2024: '2024 시상식·화보',
+        eraEditorial: '럭셔리 브랜드',
+        eraEarly: '2023 레전드'
       },
       precious: {
         index: 'CHAPTER 03',
